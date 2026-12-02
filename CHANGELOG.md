@@ -14,6 +14,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Removed
 - Validate: the `skills/de-vendors/vendors.toml` check, copied from data-engineering-skills;
   this repo has no vendored skills.
+- URL allowlist: 14 data-engineering hosts copied from data-engineering-skills (no file here
+  links to them), and the retro index lines that pointed at that repo's retros.
 
 ### Added
 - Lint: rule ids on every finding, and `scripts/lint-exempt.txt` exemptions that fail when stale.
